@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fluid_bg">#07080A</color>
+    <color name="fluid_surface">#121419</color>
+    <color name="fluid_surface_elevated">#1A1D24</color>
+    <color name="fluid_accent_blue">#4D9BFF</color>
+    <color name="fluid_emerald">#19D18B</color>
+    <color name="fluid_amber">#FF9F2E</color>
+    <color name="fluid_coral">#FF4D5E</color>
+    <color name="fluid_pill_black">#000000</color>
+    <color name="fluid_launcher_bg">#0A0C10</color>
+</resources>

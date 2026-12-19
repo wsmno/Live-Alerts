@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Live Alerts</string>
+    <string name="accessibility_service_label">Live Alerts Fluid Cloud Overlay</string>
+    <string name="accessibility_service_description">Renders the ColorOS 15/16/17 Fluid Cloud live capsule around your camera cutout with hardware-accelerated spring morphing and zero screen-content tracking.</string>
+</resources>
