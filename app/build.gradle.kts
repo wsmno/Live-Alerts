@@ -9,13 +9,23 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.coloros.fluidcloud"
+        applicationId = "com.wsmno.livealerts"
         minSdk = 33
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0-m1"
+        versionCode = 2
+        versionName = "1.0.1-m1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storeType = "PKCS12"
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
 
     buildTypes {
@@ -28,6 +38,7 @@ android {
         }
         debug {
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
