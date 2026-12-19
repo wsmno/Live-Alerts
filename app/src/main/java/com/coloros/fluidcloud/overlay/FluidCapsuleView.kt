@@ -503,15 +503,17 @@ class FluidCapsuleView(
             }
             onPinClick = {
                 hideQuickActions()
-                val first = alerts.firstOrNull() ?: return@apply
-                val updated = first.copy(isPinned = !first.isPinned)
-                alerts[0] = updated
-                onTogglePin(updated)
-                Toast.makeText(
-                    context,
-                    if (updated.isPinned) "Pinned ${updated.appName}" else "Unpinned ${updated.appName}",
-                    Toast.LENGTH_SHORT
-                ).show()
+                val first = alerts.firstOrNull()
+                if (first != null) {
+                    val updated = first.copy(isPinned = !first.isPinned)
+                    alerts[0] = updated
+                    onTogglePin(updated)
+                    Toast.makeText(
+                        context,
+                        if (updated.isPinned) "Pinned ${updated.appName}" else "Unpinned ${updated.appName}",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
             }
         }
         addView(quickActionPopup, LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT))
